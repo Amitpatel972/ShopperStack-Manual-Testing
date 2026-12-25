@@ -1,0 +1,13 @@
+ShopperStack-Manual-Testing/
+│
+├── Test-Cases/
+│   ├── Shopper-Signup.xlsx
+│   ├── Shopper-Login.xlsx
+│   ├── Search-Product.xlsx
+│   └── Add-to-Cart.xlsx
+│
+├── Bug-Reports/
+│
+├── Test-Scenarios/
+│
+└── README.md
